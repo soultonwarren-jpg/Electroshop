@@ -47,14 +47,15 @@
 
         .entete {
 
-            height: 150px;
+            height: 60px;
             align-items: center;
             display: flex;
 
             gap: 20px;
                 justify-content: space-between;
 
-            border: 2px solid rgb(247, 247, 247);
+           box-shadow: rgba(228, 223, 223, 0.075);
+           border: 2px solid rgba(0, 0, 0, 0.011);
 
 
 
@@ -236,6 +237,58 @@
         .FI{
             font-size: 20px;
         }
+        .linge{
+             width: 90%;
+            height: 120px;
+       
+            border-radius: 10px;
+            margin: 20px auto;
+        }
+        .lavelinge{
+            width: 100%;
+            height: 120px;
+            border: 2px solid rgb(255, 252, 252);
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .E{
+           border: 2px solid rgb(225, 221, 221);
+            width: 40%;
+            height: 20px;
+            border-radius: 10px;
+            text-align: center;
+            justify-content: center;
+            background-color: rgb(215, 206, 206); 
+        }
+        .En{
+           font-size: 20px; 
+        }
+        .Aspi{
+             width: 90%;
+            height: 120px;
+         
+            border-radius: 10px;
+            margin: 20px auto;
+        }
+        .Asp{
+             width: 100%;
+            height: 120px;
+           
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .Mn{
+           border: 2px solid rgb(225, 221, 221);
+            width: 40%;
+            height: 20px;
+            border-radius: 10px;
+            text-align: center;
+            justify-content: center;
+            background-color: rgb(215, 206, 206);
+        }
+        .As{
+           font-size: 20px; 
+        }
 
     </style>
 </head>
@@ -317,11 +370,24 @@
             <p class="FI"><strong>Réfrigérateurs</strong></p>
             <p>Economie d'énergie</p>
          </div>
-        
-                
         </div>
-        <div class="Produits"></div>
-        <div class="Produits"></div>
+        <div class="Produits">
+            <div class="linge">
+                <img src="Images/lave-linge.jpeg" alt="mon lave-linge" class="lavelinge">
+                <div class="E"><strong>Entretien</strong></div>
+                <p class="En"><strong>Lave-linge</strong></p>
+                <p>Silencieux & robustes</p>
+            </div>
+        </div>
+        <div class="Produits">
+            <div class="Aspi">
+                <img src="Images/aspira.jpeg" alt="aspirateurs" class="Asp">
+                <div class="Mn"><strong>Maison</strong></div>
+                <p class="As"><strong>Aspirateurs</strong></p>
+                <p>Nettoyage facile</p>
+
+            </div>
+        </div>
      </div>
 </body>
 
